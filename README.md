@@ -8,4 +8,4 @@ The 'Demo' folder contains a digit classification demonstration. Instructions fo
 - Run predict_fmnist/mnist.py and click 'Update'. The predictions for CNN, CNN-I (Inverted image presented to CNN) and GMU-CNN is displayed in the top
 
 
-**Coming soon: A cleanly structured and reusable implementation of GMUs with all tested variants, clear interfaces, and usage examples for plug-in use.**
+### Coming soon: A cleanly structured and reusable implementation of GMUs with all tested variants, clear interfaces, and usage examples for plug-in use.
